@@ -1,0 +1,5 @@
+{
+  "item.zombie_infection_mod.vaccine": "백신",
+  "effect.zombie_infection_mod.infection": "좀비 바이러스 감염",
+  "entity.zombie_infection_mod.custom_infection_zombie": "숙주 좀비"
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "zombie_infection_mod",
+  "version": "1.0.0",
+  "name": "Zombie Infection Mod",
+  "description": "좀비에게 물리면 감염되어 숙주 좀비가 되는 공포스러운 시스템을 추가합니다.",
+  "authors": [
+    "Nolanggom"
+  ],
+  "contact": {
+    "sources": "https://github.com/yourusername/yourrepo"
+  },
+  "license": "MIT",
+  "icon": "assets/zombie_infection_mod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.zombieinfection.zombieinfectionmod.ZombieInfectionMod"
+    ],
+    "client": [
+      "com.zombieinfection.zombieinfectionmod.client.ZombieInfectionClient"
+    ]
+  },
+  "mixins": [
+    "zombie_infection_mod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": ">=26.1",
+    "java": ">=21"
+  },
+  "suggests": {
+    "flanim": "*"
+  }
+}
